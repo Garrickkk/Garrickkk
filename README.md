@@ -1,6 +1,6 @@
 ## Hi, I'm Garrick
  
-Cybersecurity student at BINUS University, looking for a SOC / blue team internship.
+Cybersecurity student at BINUS University, looking for a blue team internship.
 I learn security by building the tools myself, then attacking them to see what they miss.
  
 **Portfolio:** [garrickarihta.com](https://garrickarihta.com) · **LinkedIn:** [garrickarihta](https://www.linkedin.com/in/garrickarihta)
